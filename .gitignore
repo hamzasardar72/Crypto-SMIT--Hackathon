@@ -1,0 +1,31 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data & Databases
+data/raw/
+data/*.db
+data/*.sqlite
+*.db
+*.sqlite
+
+# Logs
+logs/
+*.log
+
+# Environment Variables
+.env
+.flaskenv
+
+# IDEs
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
